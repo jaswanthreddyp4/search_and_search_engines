@@ -1,0 +1,11 @@
+
+**/__pycache__/
+*.pyc
+
+
+/search/
+
+
+/venv/
+/env/
+.env
